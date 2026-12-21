@@ -1,5 +1,5 @@
 {
-  "total": 6084,
+  "total": 6068,
   "languages": [
     {
       "name": "JavaScript",
@@ -18,8 +18,8 @@
       "pct": 7.6
     }
   ],
-  "week": 41,
+  "week": 33,
   "streak": 0,
   "best": 192,
-  "fetchedAt": "2026-12-20T05:22:10.725Z"
+  "fetchedAt": "2026-12-21T05:56:16.459Z"
 }
